@@ -99,8 +99,8 @@ export default function Testimonials() {
           {testimonials.map((t, i) => (
             <div
               key={t.name}
-              className={`glass-card-light p-6 transition-all duration-500 ${i === current ? "ring-2 shadow-lg" : ""}`}
-              style={{ ringColor: t.color }}
+              className={`glass-card-light p-6 transition-all duration-500 ${i === current ? "border-2 shadow-lg" : ""}`}
+              style={{ borderColor: t.color }}
             >
               {/* Quote */}
               <Quote className="w-8 h-8 mb-4 opacity-30" style={{ color: t.color }} />
